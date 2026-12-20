@@ -1,0 +1,7 @@
+.env
+music.db
+music.db-shm
+music.db-wal
+__pycache__/
+*.py[cod]
+.env

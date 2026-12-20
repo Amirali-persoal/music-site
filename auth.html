@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101116">
+  <meta name="description" content="ورود یا ساخت حساب کاربری آرامش روح">
+  <title>ورود و ثبت‌نام | آرامش روح</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <style>
+    :root{color-scheme:dark;--bg:#101116;--panel:#181a22;--panel2:#20222c;--line:#ffffff14;--text:#f4f2f7;--muted:#a6a4b0;--accent:#c5a7ff;--accent2:#9c7ce0;--danger:#ffaaa8;--ok:#a4e5c5}
+    *{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 85% 15%,#664f8730,transparent 38%),radial-gradient(ellipse at 12% 85%,#335f5930,transparent 35%),var(--bg);color:var(--text);font-family:Vazirmatn,"Segoe UI",Tahoma,sans-serif;display:grid;place-items:center;padding:28px 18px}
+    a{color:inherit;text-decoration:none}.shell{width:min(100%,1000px)}.top{display:flex;align-items:center;justify-content:space-between;margin-bottom:22px}.brand{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:18px}.mark{width:38px;height:38px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(145deg,#d5c4ff,#8d6ad0);color:#201530}.mark svg{width:22px;height:22px}.back{color:var(--muted);font-size:13px}.back:hover{color:var(--text)}
+    .layout{display:grid;grid-template-columns:1fr .92fr;min-height:600px;border:1px solid var(--line);border-radius:28px;overflow:hidden;background:#14151bd9;box-shadow:0 32px 100px #0006;backdrop-filter:blur(18px)}.story{position:relative;padding:58px 48px;overflow:hidden;background:linear-gradient(145deg,#7860a044,#26463f35 80%),#171820;display:flex;flex-direction:column;justify-content:space-between}.story:before,.story:after{content:"";position:absolute;border:1px solid #ffffff12;border-radius:50%;width:390px;height:390px;top:25%;right:-180px}.story:after{width:270px;height:270px;top:33%;right:-120px}.story-copy,.quote{position:relative;z-index:1}.eyebrow{display:inline-flex;align-items:center;gap:8px;border:1px solid #ffffff1c;background:#ffffff09;border-radius:999px;padding:8px 12px;color:#d3c5ef;font-size:12px}.dot{width:7px;height:7px;background:#bcf0d2;border-radius:50%;box-shadow:0 0 15px #a1edc9}.story h1{font-size:clamp(32px,4vw,48px);line-height:1.45;letter-spacing:-1.4px;margin:25px 0 15px}.story h1 span{color:#d4c2ff}.story-copy>p{max-width:410px;color:#bab8c4;line-height:2;font-size:14px}.notes{display:flex;gap:12px;margin-top:35px}.note{width:55px;height:55px;border:1px solid #ffffff20;background:#ffffff0a;border-radius:17px;display:grid;place-items:center;color:#d0bcff;font-size:20px}.quote{border-top:1px solid #ffffff1c;padding-top:22px;color:#d6d2dd;line-height:1.9;font-size:13px}.quote small{display:block;color:#9693a2;margin-top:8px}
+    .form-panel{padding:50px clamp(25px,5vw,56px);display:flex;flex-direction:column;justify-content:center}.form-panel h2{font-size:28px;margin:0 0 9px}.lead{color:var(--muted);font-size:13px;line-height:1.9;margin:0 0 24px}.mode-switch{display:grid;grid-template-columns:1fr 1fr;background:#0e0f14;border:1px solid var(--line);padding:4px;border-radius:13px;margin-bottom:23px}.mode-switch button{font:inherit;color:var(--muted);border:0;background:transparent;border-radius:10px;padding:10px;cursor:pointer}.mode-switch button.active{color:var(--text);background:#292630;box-shadow:inset 0 0 0 1px #ffffff12}.fields{display:grid;gap:15px}.field{display:grid;gap:8px}.field[hidden]{display:none}.field label{font-size:12px;color:#d3d0d9}.field input{width:100%;height:48px;border:1px solid #ffffff1a;border-radius:12px;background:#101116;color:var(--text);padding:0 14px;font:inherit;font-size:13px;outline:none;transition:border .2s,box-shadow .2s}.field input::placeholder{color:#73717d}.field input:focus{border-color:#b99bf1;box-shadow:0 0 0 3px #ad8bf51f}.password-options{display:flex;align-items:center;justify-content:space-between;color:var(--muted);font-size:11px;margin-top:-1px}.check{display:inline-flex;align-items:center;gap:7px;cursor:pointer}.check input{accent-color:#b99bf1}.submit{height:49px;border:0;border-radius:13px;background:linear-gradient(115deg,#d7c5ff,#a985e8);color:#21172e;font:inherit;font-weight:800;cursor:pointer;box-shadow:0 10px 28px #9b79da20;transition:transform .2s,filter .2s}.submit:hover{transform:translateY(-1px);filter:brightness(1.06)}.submit:disabled{opacity:.6;cursor:wait;transform:none}.feedback{min-height:21px;margin:0;color:var(--danger);font-size:12px;line-height:1.8}.feedback.ok{color:var(--ok)}.privacy{display:flex;align-items:flex-start;gap:9px;margin-top:17px;color:#8d8b97;font-size:11px;line-height:1.8}.privacy svg{flex:none;width:16px;height:16px;color:#b9a0ed;margin-top:2px}.foot{text-align:center;color:#777581;font-size:11px;margin-top:24px}.foot a{color:#c5a7ff}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+    @media(max-width:760px){.layout{grid-template-columns:1fr;min-height:0}.story{padding:28px 28px 24px;min-height:265px}.story h1{font-size:31px;margin:17px 0 7px}.story-copy>p{font-size:12px;margin:0}.notes{display:none}.quote{margin-top:22px;padding-top:14px;font-size:11px}.form-panel{padding:32px 27px 35px}.form-panel h2{font-size:24px}}
+    @media(max-width:420px){body{padding:18px 12px}.top{margin-bottom:16px}.story{padding:23px 20px}.form-panel{padding:28px 20px}.brand{font-size:15px}.mark{width:34px;height:34px}}
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <header class="top">
+      <a class="brand" href="/" aria-label="بازگشت به آرامش روح"><span class="mark"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 18V5l11-2v13M9 18c0 1.1-1.34 2-3 2s-3-.9-3-2 1.34-2 3-2 3 .9 3 2Zm11-2c0 1.1-1.34 2-3 2s-3-.9-3-2 1.34-2 3-2 3 .9 3 2ZM9 8l11-2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>آرامش روح</a>
+      <a class="back" href="/">بازگشت به سایت ←</a>
+    </header>
+    <div class="layout">
+      <section class="story" aria-label="معرفی آرامش روح">
+        <div class="story-copy"><span class="eyebrow"><span class="dot"></span>جایی برای موسیقیِ حالِ خوب</span><h1>لحظه‌ای برای خودت،<br><span>با یک آهنگِ خوب.</span></h1><p>حساب بساز تا آهنگ‌های محبوبت را نگه داری و کتابخانهٔ موسیقی دستگاهت همیشه همراهت باشد.</p><div class="notes" aria-hidden="true"><span class="note">♫</span><span class="note">♪</span><span class="note">♬</span></div></div>
+        <div class="quote">«موسیقی، راهی کوتاه برای رسیدن به حالِ بهتر است.»<small>کتابخانهٔ موسیقی آرامش روح</small></div>
+      </section>
+      <section class="form-panel" aria-labelledby="formTitle">
+        <h2 id="formTitle">خوش آمدی</h2><p id="formLead" class="lead">برای ادامه وارد حساب خودت شو.</p>
+        <div class="mode-switch" role="tablist" aria-label="انتخاب ورود یا ثبت‌نام"><button id="loginTab" type="button" role="tab" aria-selected="true">ورود</button><button id="signupTab" type="button" role="tab" aria-selected="false">ساخت حساب</button></div>
+        <form id="authForm" novalidate>
+          <div class="fields">
+            <div id="nameField" class="field" hidden><label for="name">نام نمایشی</label><input id="name" name="name" type="text" autocomplete="name" maxlength="60" placeholder="مثلاً سارا"></div>
+            <div class="field"><label for="email">ایمیل</label><input id="email" name="email" type="email" autocomplete="email" maxlength="254" placeholder="name@example.com" required></div>
+            <div class="field"><label for="password">گذرواژه</label><input id="password" name="password" type="password" autocomplete="current-password" minlength="10" maxlength="1024" placeholder="حداقل ۱۰ نویسه" required></div>
+            <div id="confirmField" class="field" hidden><label for="confirm">تکرار گذرواژه</label><input id="confirm" name="confirm" type="password" autocomplete="new-password" minlength="10" maxlength="1024" placeholder="گذرواژه را دوباره بنویس"></div>
+            <div class="password-options"><label class="check"><input id="showPassword" type="checkbox">نمایش گذرواژه</label><span id="passwordHint">حداقل ۱۰ نویسه</span></div>
+            <button id="submitButton" class="submit" type="submit">ورود به حساب</button>
+            <p id="feedback" class="feedback" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+        <div class="privacy"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3 5 6v5c0 4.6 3 8.5 7 10 4-1.5 7-5.4 7-10V6l-7-3Zm-3 9 2 2 4-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>گذرواژه با PBKDF2 به‌صورت هش ایمن نگه‌داری می‌شود و ایمیل برای ورود به حسابت استفاده می‌شود.</span></div>
+      </section>
+    </div>
+    <footer class="foot">با ساخت حساب، استفاده از <a href="/">آرامش روح</a> را آغاز می‌کنی.</footer>
+  </main>
+  <script>
+    const $=selector=>document.querySelector(selector);
+    const state={mode:new URLSearchParams(location.search).get('mode')==='signup'?'signup':'login'};
+    async function api(path,body){const response=await fetch(path,{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(body)});let data={};try{data=await response.json()}catch{}if(!response.ok)throw new Error(data.error||'ارتباط با سرور برقرار نشد.');return data}
+    function setMode(mode){state.mode=mode;const signup=mode==='signup';$('#nameField').hidden=!signup;$('#confirmField').hidden=!signup;$('#name').required=signup;$('#confirm').required=signup;$('#password').autocomplete=signup?'new-password':'current-password';$('#loginTab').classList.toggle('active',!signup);$('#signupTab').classList.toggle('active',signup);$('#loginTab').setAttribute('aria-selected',String(!signup));$('#signupTab').setAttribute('aria-selected',String(signup));$('#formTitle').textContent=signup?'ساخت حساب تازه':'خوش آمدی';$('#formLead').textContent=signup?'چند لحظه تا ساخت کتابخانهٔ شخصی موسیقی‌ات فاصله داری.':'برای ادامه وارد حساب خودت شو.';$('#submitButton').textContent=signup?'ساخت حساب':'ورود به حساب';$('#passwordHint').textContent=signup?'حداقل ۱۰ نویسه':'حداقل ۱۰ نویسه';$('#feedback').textContent='';history.replaceState(null,'',signup?'?mode=signup':'?mode=login')}
+    $('#loginTab').addEventListener('click',()=>setMode('login'));$('#signupTab').addEventListener('click',()=>setMode('signup'));
+    $('#showPassword').addEventListener('change',()=>{const type=$('#showPassword').checked?'text':'password';$('#password').type=type;$('#confirm').type=type});
+    $('#authForm').addEventListener('submit',async event=>{event.preventDefault();const feedback=$('#feedback');feedback.classList.remove('ok');feedback.textContent='';const email=$('#email').value.trim();const password=$('#password').value;const body={email,password};if(state.mode==='signup'){body.name=$('#name').value.trim();if(password!==$('#confirm').value){feedback.textContent='تکرار گذرواژه با گذرواژه یکسان نیست.';$('#confirm').focus();return}if(password.length<10){feedback.textContent='گذرواژه باید دست‌کم ۱۰ نویسه داشته باشد.';$('#password').focus();return}}const button=$('#submitButton');button.disabled=true;button.textContent=state.mode==='signup'?'در حال ساخت حساب…':'در حال ورود…';try{await api(state.mode==='signup'?'/api/signup':'/api/login',body);feedback.classList.add('ok');feedback.textContent='ورود موفق بود؛ در حال بازگشت…';location.replace('/')}catch(error){feedback.textContent=error.message}finally{button.disabled=false;button.textContent=state.mode==='signup'?'ساخت حساب':'ورود به حساب'}});
+    setMode(state.mode);
+    fetch('/api/me',{credentials:'same-origin'}).then(response=>response.json()).then(data=>{if(data.user)location.replace('/')}).catch(()=>{});
+  </script>
+</body>
+</html>
